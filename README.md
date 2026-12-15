@@ -1,3 +1,2 @@
-# list-all-games-wasm
-
-# senki-verse-web.vercel.app
+# 1. senki-verse-web.vercel.app
+# 2. valclone.vercel.app
